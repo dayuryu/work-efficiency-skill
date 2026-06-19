@@ -13,12 +13,12 @@ skill 本体就在仓库根目录,clone 进去即装好:
 
 ```bash
 # macOS / Linux / Windows(Git Bash)
-git clone https://github.com/<your-name>/work-efficiency-skill.git ~/.claude/skills/work-efficiency
+git clone https://github.com/dayuryu/work-efficiency-skill.git ~/.claude/skills/work-efficiency
 ```
 
 ```powershell
 # Windows PowerShell
-git clone https://github.com/<your-name>/work-efficiency-skill.git "$env:USERPROFILE\.claude\skills\work-efficiency"
+git clone https://github.com/dayuryu/work-efficiency-skill.git "$env:USERPROFILE\.claude\skills\work-efficiency"
 ```
 
 以后更新:进入该目录 `git pull` 即可,Claude Code 会实时热加载,无需重开窗口。
@@ -26,7 +26,7 @@ git clone https://github.com/<your-name>/work-efficiency-skill.git "$env:USERPRO
 ### 方式二:clone 到任意位置,再用脚本安装
 
 ```bash
-git clone https://github.com/<your-name>/work-efficiency-skill.git
+git clone https://github.com/dayuryu/work-efficiency-skill.git
 cd work-efficiency-skill
 
 # macOS / Linux / Git Bash
